@@ -1,7 +1,7 @@
 {
     "python-envs.pythonProjects": [
         {
-            "path": "activitat_2_1.py",
+            "path": "Ra2/activitat_2_1.py",
             "envManager": "ms-python.python:venv",
             "packageManager": "ms-python.python:pip"
         }
